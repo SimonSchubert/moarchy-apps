@@ -53,7 +53,7 @@ jobs:
     outputs:
       apps: ${{ steps.pick.outputs.apps }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0   # the diff below needs history, not just the tip
 
@@ -134,7 +134,7 @@ jobs:
         app: ${{ fromJSON(needs.detect.outputs.apps) }}
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup build user
         run: |
